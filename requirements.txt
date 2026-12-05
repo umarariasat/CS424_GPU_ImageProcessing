@@ -2,6 +2,6 @@ streamlit
 numpy
 opencv-python-headless
 Pillow
-taichi
+taichi==1.7.4
 pandas
 matplotlib
