@@ -1,0 +1,2 @@
+Operation,Image Width,Image Height,CPU Median (seconds),GPU Median (seconds),Speedup,CPU Throughput (MPixels/s),GPU Throughput (MPixels/s),Maximum Pixel Difference,Identical Outputs
+Sobel,853,1280,0.013633541500439605,0.001944895499946142,7.009909530263783,80.08484075577826,561.3874884435875,0,True

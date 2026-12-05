@@ -1,0 +1,2 @@
+Operation,Input Width,Input Height,Output Width,Output Height,CPU Median (seconds),GPU Median (seconds),Speedup,CPU Throughput (MPixels/s),GPU Throughput (MPixels/s),Maximum Pixel Difference,Average Pixel Difference,Differing Values Percentage
+Bilinear Resizing,853,1280,640,426,0.0007198335001703526,0.002528167000036774,0.28472545530413224,378.75425349817453,107.84097727564446,1,0.049948650234741786,4.994865023474179
